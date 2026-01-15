@@ -1,0 +1,117 @@
+<!DOCTOTYPE html>
+<html lang="Français"
+<link rel="stylesheet" href="style.css">>
+    <meta charset="UFT-8">
+    <title>Mon premier site </title>
+</head>
+<body>
+
+
+
+            <h1>UNIVERSITE DE LUBUMBASHI</h1>
+            <h2>ECOLE SUPERIEURE DES INGENIEURS INDUSTRIELS</h2>
+
+    <img src="C:\Users\USER\Pictures\UNILU.jpg.jpg" alt="Logo of the University of Lubumbashi, symbolizing higher education and academic excellence in the Democratic Republic of Congo." />
+    <img src="C:\Users\USER\Pictures\esi.jpg.jpg" alt="Logo of the Ecole Supérieure des Ingénieurs Industriels (ESI), representing engineering education and innovation in the Democratic Republic of Congo." />
+            
+            <h3>BIENVENUE SUR MON SITE</h3> 
+
+    <p>Bonjour je m'appelle BAKATUSHIPA KANOWA Isidore, Etudiant à l'Ecole Supérieure des Ingenieurs Industriels, ESI de l'Université de Lubumbashi, passioné du Génie Civil faisant référence au géotechnique, hydraulique, environnement et transport. Par ce site je viens vous présenter ma biographie!.</p> 
+
+            <h3>VOICI ALORS LE VIF</h3>
+
+    <p>Je suis né à Kinshasa, le 15 Juin 2002</p>
+    <p>j'ai un parcours important parlant des mes études primaires, secondaires et humanitaire qui vous sont présenté dans le tableau ci-dessous.</p>
+        <table border="1">
+  <thead>
+    <tr>
+      <th>ETUDES PRIMAIRES</th>
+      <th>ETUDES SECONDAIRES</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Complexe Scolaire MGR BAKOLE</td>
+      <td>Complexe Scolaire MGR BAKOLE</td>
+    </tr>
+    <tr>
+      <td>Certificat d'Etudes Primaires</td>
+      <td>Diplome d'Etat</td>
+
+            <h4><details approfondue </h4>
+
+
+<table border="1" style="width:100%; border-collapse: collapse; text-align: center;">
+  <thead>
+    <tr>
+      <th>N°</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>NOMS</td>
+      <td>BAKATUSHIPA KANOWA ISIDORE</td>
+      <td>FURAHA MAZAMBI ROSE </td>
+      <td>ILUNGA KILOTWA CELINE</td>
+      <td>RAMAZANI LAURENT GRACE </td>
+      <td>RAMAZANI FURAHA </td>
+    </tr>
+    <tr>
+      <td>ADRESSES</td>
+      <td>Savonier, Kampemba, Lubumbashi, <RD-Congo></RD-Congo></td>
+      <td>Kalomba Kasapa, 38, Lubumbaashi, RD Congo</td>
+      <td>Av. Sinai, n°23, Kalubwee, Commune de Lubumbashi, Lubumbashi RDC</td>
+      <td>Barrière Kasapa, Commune de Lubumbashi</td>
+      <td>Barrière Kasapa, Commune de Lubumbashi</td>
+    </tr>
+    <tr>
+      <td>TELEPHONE</td>
+      <td>+243830236834</td>
+      <td>+243902469598</td>
+      <td>+243999022396</td>
+      <td>+243990307881/td>
+      <td>+995663487253</td>
+    </tr>
+    <tr>
+      <td>NOM DU PERE</td>
+      <td>KANOWA</td>
+      <td>MAZAMBI</td>
+      <td>BRUNOM</td>
+      <td>RAMAZANT</td>
+      <td>RAMAZANI</td>
+
+   </tr>
+  </tbody>
+</table>
+    </tr>
+  </tbody>
+</table>
+
+
+            <h4>MES IMAGES</h4>
+
+    <div class="gallery">
+    <img src="C:\Users\USER\Desktop\erick1.jpeg" alt="Image 1">
+    
+</div>
+    
+            <h5>CONTACTEZ-MOI</h5>
+
+<p>Je vous remercie infinement d'avoir parcouru mon tout premier site internet tout en ayant pas notre Assistant Mwalimu KAYEMBE. Merci infinement</p> 
+    <p>Pour plus d'information</p>
+    <p>+243830236834</p>
+    <p></p>bakatushipaerick@gmail.com</p>
+
+</p>
+ 
+
+</body>
+</html>
+
+
+
